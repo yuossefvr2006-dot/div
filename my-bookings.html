@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>حجوزاتي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="main-container">
+        <nav class="sidebar">
+            <a href="dashboard.html">الصفحةالرئيسية </a>
+            <a href="my-bookings.html" class="active">حجوزاتي</a>
+            <a href="gallery.html">معرض الصور</a>
+            <a href="photographers.html">المصورين</a>
+        </nav>
+        <div class="content">
+            <h2>حجوزاتي</h2>
+            
+            <!-- نموذج الحجز -->
+            <div class="booking-form">
+                <form action="#">
+                    <label>الاسم:</label>
+                    <input type="text" placeholder="أدخل اسمك" required>
+                    
+                    <label>رقم الجوال:</label>
+                    <input type="tel" placeholder="05XXXXXXXX" required>
+                    
+                    <label>تاريخ الحجز:</label>
+                    <input type="text" placeholder="يوم/شهر/سنه" dir="ltr" style="text-align: right;" required>
+                    
+                    <button type="submit">تأكيد الحجز</button>
+                </form>
+            </div>
+
+            <!-- الجدول خق الجدول -->
+            <div class="simple-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>اليوم</th>
+                            <th>التاريخ (ديسمبر 2026)</th>
+                            <th>حالة الحجز</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>الثلاثاء</td>
+                            <td>2026-12-01</td>
+                            <td class="status-booked">محجوز</td>
+                        </tr>
+                        <tr>
+                            <td>الأربعاء</td>
+                            <td>2026-12-02</td>
+                            <td class="status-available">متاح</td>
+                        </tr>
+                        <tr>
+                            <td>الخميس</td>
+                            <td>2026-12-03</td>
+                            <td class="status-booked">محجوز</td>
+                        </tr>
+                        <tr>
+                            <td>الجمعة</td>
+                            <td>2026-12-04</td>
+                            <td class="status-available">متاح</td>
+                        </tr>
+                        <tr>
+                            <td>السبت</td>
+                            <td>2026-12-05</td>
+                            <td class="status-booked">محجوز</td>
+                        </tr>
+                        <tr>
+                            <td>الأحد</td>
+                            <td>2026-12-06</td>
+                            <td class="status-available">متاح</td>
+                        </tr>
+                        <tr>
+                            <td>الاثنين</td>
+                            <td>2026-12-07</td>
+                            <td class="status-booked">محجوز</td>
+                        </tr>
+                        <tr>
+                            <td>الثلاثاء</td>
+                            <td>2026-12-08</td>
+                            <td class="status-available">متاح</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </div>
+</body>
+
+</html>
